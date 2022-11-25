@@ -1,4 +1,5 @@
-Page One
+Menu Principal
 
-Esta pagina referencia a la home:
 [Ir a la home](Home)
+
+[Ir a la page 2](Page Two)
